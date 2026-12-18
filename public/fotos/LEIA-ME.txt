@@ -1,0 +1,4 @@
+Para trocar as fotografias do site:
+1. Salve as fotos de vocês nesta pasta com os nomes foto-1.jpg, foto-2.jpg ... foto-6.jpg (substituindo as atuais).
+2. Fotos em pé (formato 4:5) ficam melhores.
+3. Para mudar legendas, adicionar ou remover fotos, edite a lista "fotos" em  src/content/site.ts.

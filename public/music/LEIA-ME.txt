@@ -1,0 +1,4 @@
+Para trocar a música do site:
+1. Salve o seu áudio nesta pasta com o nome  musica.mp3  (substituindo o atual).
+2. Se quiser usar outro nome de arquivo, mude o caminho em  src/content/site.ts  (campo "arquivo").
+Use apenas músicas próprias ou com autorização de uso.
