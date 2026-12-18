@@ -1,10 +1,10 @@
-# Luana Under Starlight
+
 
 faça para mim com bastante detalhes
 
-This project was built with [Lovable](https://lovable.dev).
 
-**Live app**: https://luana-under-starlight.lovable.app
+
+**Live app**: 
 
 ## Build with Lovable
 
